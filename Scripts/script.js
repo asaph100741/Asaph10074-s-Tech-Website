@@ -17,8 +17,8 @@ const images = [
     "Images/4.webp",
     "Images/5.webp",
     "Images/6.webp",
-    "Images/Screenshot%202026-10-07%20220201.png",
-    "Images/Screenshot%202026-10-07%20215530.png",
+    "Images/Screenshot%202026-10-07%20220201.webp",
+    "Images/Screenshot%202026-10-07%20215530.webp",
   ],
   translations = {
     en: {
@@ -2624,11 +2624,11 @@ function initTheme() {
           : '<img src="icons/light_mode_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="theme-toggle-icon" width="16" height="16" decoding="async">Light M3'
         : r === "frutiger-green"
           ? i
-            ? '<img src="icons/bq1cs5dru3eh55vko1ocjtl75m-5700faf19a8d83c6a8a5934c47278324.png" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Dark Frutiger Aero Green'
-            : '<img src="icons/2bjr5vsecvqblh5fd2j480ab0m-550eb7eaa67f3705388ce8e86926693d.png" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Light Frutiger Aero Green'
+            ? '<img src="icons/bq1cs5dru3eh55vko1ocjtl75m-5700faf19a8d83c6a8a5934c47278324.webp" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Dark Frutiger Aero Green'
+            : '<img src="icons/2bjr5vsecvqblh5fd2j480ab0m-550eb7eaa67f3705388ce8e86926693d.webp" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Light Frutiger Aero Green'
           : r === "frutiger-blue"
             ? i
-              ? '<img src="icons/windows-vista-microsoft-windows-windows-xp-operating-system-windows-vista-png-image-aca2b509794174c0865608d56548010e.png" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Dark Frutiger Aero Blue'
+              ? '<img src="icons/windows-vista-microsoft-windows-windows-xp-operating-system-windows-vista-png-image-aca2b509794174c0865608d56548010e.webp" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Dark Frutiger Aero Blue'
               : '<img src="icons/Windows_Aqua.webp" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Light Frutiger Aero Blue'
             : r === "skeuo"
               ? i
@@ -2636,7 +2636,7 @@ function initTheme() {
                 : '<img src="icons/skeuo-light.svg" alt="" class="theme-toggle-icon" width="16" height="16" decoding="async">Light Aero Skeuomorphism'
               : i
                 ? '<img src="icons/8sil1tc7h17gm6lqdnvfq7l429-60430741bc79bdf5f082c9779c34a117.png" alt="" class="theme-toggle-icon theme-toggle-icon-orb theme-toggle-icon-orb-dark" width="16" height="16" decoding="async">Dark Aero'
-                : '<img src="icons/7ghqebv49qe5r2isc1fto4kd15-609f802a1ab8135d61445277298fac2d.png" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Light Aero';
+                : '<img src="icons/7ghqebv49qe5r2isc1fto4kd15-609f802a1ab8135d61445277298fac2d.webp" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Light Aero';
     };
     var a = o;
     ((e.innerHTML = o(document.body.classList.contains("light-mode"))),
@@ -2798,11 +2798,11 @@ function initThemeOptions() {
                     : '<img src="icons/light_mode_40dp_000000_FILL0_wght400_GRAD0_opsz40.svg" alt="" class="theme-toggle-icon" width="16" height="16" decoding="async">Light M3'
                   : w === "frutiger-green"
                     ? g
-                      ? '<img src="icons/bq1cs5dru3eh55vko1ocjtl75m-5700faf19a8d83c6a8a5934c47278324.png" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Dark Frutiger Aero Green'
-                      : '<img src="icons/2bjr5vsecvqblh5fd2j480ab0m-550eb7eaa67f3705388ce8e86926693d.png" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Light Frutiger Aero Green'
+                      ? '<img src="icons/bq1cs5dru3eh55vko1ocjtl75m-5700faf19a8d83c6a8a5934c47278324.webp" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Dark Frutiger Aero Green'
+                      : '<img src="icons/2bjr5vsecvqblh5fd2j480ab0m-550eb7eaa67f3705388ce8e86926693d.webp" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Light Frutiger Aero Green'
                     : w === "frutiger-blue"
                       ? g
-                        ? '<img src="icons/windows-vista-microsoft-windows-windows-xp-operating-system-windows-vista-png-image-aca2b509794174c0865608d56548010e.png" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Dark Frutiger Aero Blue'
+                        ? '<img src="icons/windows-vista-microsoft-windows-windows-xp-operating-system-windows-vista-png-image-aca2b509794174c0865608d56548010e.webp" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Dark Frutiger Aero Blue'
                         : '<img src="icons/Windows_Aqua.webp" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Light Frutiger Aero Blue'
                       : w === "skeuo"
                         ? g
@@ -2810,7 +2810,7 @@ function initThemeOptions() {
                           : '<img src="icons/skeuo-light.svg" alt="" class="theme-toggle-icon" width="16" height="16" decoding="async">Light Aero Skeuomorphism'
                         : g
                           ? '<img src="icons/8sil1tc7h17gm6lqdnvfq7l429-60430741bc79bdf5f082c9779c34a117.png" alt="" class="theme-toggle-icon theme-toggle-icon-orb theme-toggle-icon-orb-dark" width="16" height="16" decoding="async">Dark Aero'
-                          : '<img src="icons/7ghqebv49qe5r2isc1fto4kd15-609f802a1ab8135d61445277298fac2d.png" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Light Aero';
+                          : '<img src="icons/7ghqebv49qe5r2isc1fto4kd15-609f802a1ab8135d61445277298fac2d.webp" alt="" class="theme-toggle-icon theme-toggle-icon-orb" width="16" height="16" decoding="async">Light Aero';
             }
             const y =
                 {
@@ -2898,12 +2898,12 @@ function loadThemeCSS(e) {
     ),
     ensureThemeLink(
       "theme-skeuo-css",
-      "Styles/theme-skeuo.css?v=48bb0d7a",
+      "Styles/theme-skeuo.css?v=2cda31b9",
       e === "skeuo",
     ),
     ensureThemeLink(
       "theme-frutiger-css",
-      "Styles/theme-frutiger.css?v=25b8225a",
+      "Styles/theme-frutiger.css?v=8b1f4f7d",
       e === "frutiger",
     ));
 }

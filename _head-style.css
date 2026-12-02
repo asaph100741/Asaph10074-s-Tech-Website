@@ -355,7 +355,7 @@ a:hover {
 }
 
 a:visited {
-  color: var(--fa-green-dark);
+  color: var(--w7-link-c, #06c);
 }
 
 .card .about-bio,
