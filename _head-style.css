@@ -355,7 +355,7 @@ a:hover {
 }
 
 a:visited {
-  color: var(--fa-green-dark);
+  color: var(--w7-link-c, #06c);
 }
 
 .card .about-bio,
@@ -469,12 +469,12 @@ code.reg-path {
 pre.reg-snippet {
   display: block;
   width: 100%;
-  max-width: 500px;
-  margin: 0 auto .75rem !important;
+  max-width: min(100%, 62ch);
+  margin: 0 0 .75rem !important;
   padding: 10px 14px;
   border-radius: 6px;
   white-space: pre-wrap;
-  text-align: center;
+  text-align: left;
 }
 
 .windows-iso-form {
